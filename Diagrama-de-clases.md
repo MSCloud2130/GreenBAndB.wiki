@@ -1,1 +1,1 @@
-PLACEHOLDER DIAGRAMA DE CLASES
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2d648e97-5b1d-42a3-868a-0b66771b3fb1/GreenBnB_-_Class_Diagram.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210926%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210926T231822Z&X-Amz-Expires=86400&X-Amz-Signature=460755be092c48ecc17fa849a490e077605f5fdf780d3e150f2ef97242823d95&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22GreenBnB%2520-%2520Class%2520Diagram.jpg%22)
