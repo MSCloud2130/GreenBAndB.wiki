@@ -18,5 +18,5 @@ y la consulta dados los parámetros del usuario.
 
 Finalmente, en el quinto video se puede ver la demostración de la funcionalidad de carrito y de compra que resulta en una orden generada.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wlDwal4d3JY/0.jpg)](https://www.youtube.com/watch?v=wlDwal4d3JY)
+[![IMAGE ALT TEXT HERE](https://youtu.be/CPW3OBk7Kug)
 
