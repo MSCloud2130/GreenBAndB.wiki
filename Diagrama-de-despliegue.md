@@ -1,4 +1,4 @@
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/bf398895-bf06-4a5e-9d27-62deb2cda582/GreenBnB_-_Deployment_Diagram.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210926%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210926T231847Z&X-Amz-Expires=86400&X-Amz-Signature=99562c6a7588cae76e8d337eb71576b9c5677ebba47e013b0d1c15c5489b4fd0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22GreenBnB%2520-%2520Deployment%2520Diagram.jpg%22)
+![](https://drive.google.com/uc?id=1x2nHh0bKa0ibo2Ay4M2bxWBLl2hXMMs7)
 
 En este diagrama se representa la forma en la que es desplegado nuestro sistema. 
 
