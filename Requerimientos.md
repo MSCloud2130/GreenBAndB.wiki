@@ -1,4 +1,4 @@
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c3fbfaa7-773a-4163-9bdc-3757c8c47d7e/GreenBnB_-_Use_Case_Diagram.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210926%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210926T232012Z&X-Amz-Expires=86400&X-Amz-Signature=df9ed45a814519ddbd6032e67cded0a9a9219fb444201bf8e1fb579e1c5cf70d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22GreenBnB%2520-%2520Use%2520Case%2520Diagram.jpg%22)
+![](https://drive.google.com/uc?id=12jHXmcLbXXfQ4FlBCPu__KKe1HGcg5mn)
 
 Este diagrama tiene objetivo representar las funcionalidades a las que tienen acceso los actores que van a interactuar con nuestro sistema. 
 Identificamos 3 actores en nuestro sistema:
