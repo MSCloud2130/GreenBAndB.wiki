@@ -1,4 +1,4 @@
-![](https://www.dropbox.com/s/dsd4bup6z69et5e/GreenBnB%2520-%2520Class%2520Diagram.jpg?dl=0)
+![](https://www.dropbox.com/s/dsd4bup6z69et5e/GreenBnB%2520-%2520Class%2520Diagram.jpg?dl=1)
 
 En este diagrama se encuentran representados las entidades de la que se componen el sistema y las relaciones entre las mismas. 
 En cuanto a los usuarios (tanto clientes como proveedores), contarán con una "Sesión" la intención de esta es gestionar la autorización y el acceso a funcionalidades. 
